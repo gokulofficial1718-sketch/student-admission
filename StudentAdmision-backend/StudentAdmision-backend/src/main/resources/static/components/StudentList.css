@@ -1,0 +1,51 @@
+/* Student card */
+.student-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+/* Left content (student details) */
+.student-info {
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Right side buttons */
+.student-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Edit button */
+.edit-btn {
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.edit-btn:hover,
+.delete-btn:hover {
+  opacity: 0.85;
+}
